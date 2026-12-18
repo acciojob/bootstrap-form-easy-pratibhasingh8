@@ -1,2 +1,8 @@
 
-/* Your CSS Code here. */
+/* Your CSS Code here. */*{
+    padding: 20px;
+    margin: 0px;
+}
+body {
+  background-color: #ffffff;
+}
